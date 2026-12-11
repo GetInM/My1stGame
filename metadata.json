@@ -1,0 +1,6 @@
+{
+  "name": "Magnet Fisher",
+  "description": "An original casual portrait magnet-fishing game for Android with one-hand tension reeling, upgrades, mystery crates, and offline progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

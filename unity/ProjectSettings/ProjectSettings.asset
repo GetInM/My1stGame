@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 26
+  productGUID: 8a1f2b3c4d5e6f708192a3b4c5d6e7f8
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 0
+  AndroidSplashScreenScale: 0
+  companyName: MagnetFisherStudio
+  productName: Magnet Fisher
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.05490196, g: 0.45490196, b: 0.5647059, a: 1}
+  m_ShowUnitySplashScreen: 1
+  bundleVersion: 1.0.0
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 24
+  AndroidTargetSdkVersion: 34
+  AndroidTargetArchitectures: 3
+  allowedAutorotateToPortrait: 1
+  allowedAutorotateToPortraitUpsideDown: 0
+  allowedAutorotateToLandscapeRight: 0
+  allowedAutorotateToLandscapeLeft: 0
+  useOSAutorotation: 0
+  applicationIdentifier:
+    Android: com.magnetfisher.game
+  scriptingBackend:
+    Android: 1
+  AndroidBuildSystem: 1
+  AndroidCreateSymbols: 0
+  gcIncremental: 1
+  stripEngineCode: 1

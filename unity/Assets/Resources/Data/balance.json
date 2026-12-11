@@ -1,0 +1,278 @@
+{
+  "version": "1.0.0",
+  "prototypeMode": {
+    "activeRiverCount": 1,
+    "activeItemCount": 10,
+    "fullGameRivers": 3,
+    "fullGameItems": 40
+  },
+  "adPolicy": {
+    "interstitialGracePeriodSec": 300,
+    "interstitialCooldownSec": 120,
+    "catchesPerInterstitialBreak": 3,
+    "rewardedSaleMultiplier": 2,
+    "maxRetriesPerCast": 1
+  },
+  "tension": {
+    "safeMin": 0.2,
+    "safeMax": 0.75,
+    "dangerThreshold": 0.75,
+    "snapThreshold": 1.0,
+    "releaseCoolRate": 0.68,
+    "baseHoldRiseRate": 0.24,
+    "struggleIntervalMinSec": 1.8,
+    "struggleIntervalMaxSec": 3.4,
+    "struggleDurationSec": 0.75
+  },
+  "rivers": [
+    {
+      "id": "willow_creek",
+      "name": "Willow Creek",
+      "subtitle": "Sunlit Shallow Stream",
+      "unlockCost": 0,
+      "maxDepthMeters": 14,
+      "currentSpeed": 0.35,
+      "waterTopColor": "#38BDF8",
+      "waterMidColor": "#0E7490",
+      "waterDeepColor": "#083344",
+      "unlockedInPrototype": true
+    },
+    {
+      "id": "ironbridge_canal",
+      "name": "Ironbridge Canal",
+      "subtitle": "Historic Brick Waterway (Full Release)",
+      "unlockCost": 650,
+      "maxDepthMeters": 26,
+      "currentSpeed": 0.55,
+      "waterTopColor": "#2DD4BF",
+      "waterMidColor": "#0F766E",
+      "waterDeepColor": "#042F2E",
+      "unlockedInPrototype": false
+    },
+    {
+      "id": "sunken_gorge",
+      "name": "Sunken Gorge",
+      "subtitle": "Deep Emerald Canyon (Full Release)",
+      "unlockCost": 1800,
+      "maxDepthMeters": 42,
+      "currentSpeed": 0.75,
+      "waterTopColor": "#34D399",
+      "waterMidColor": "#047857",
+      "waterDeepColor": "#022C22",
+      "unlockedInPrototype": false
+    }
+  ],
+  "items": [
+    {
+      "id": "tin_can",
+      "riverId": "willow_creek",
+      "name": "Rusted Tin Can",
+      "rarity": "Common",
+      "weightKg": 0.4,
+      "baseValue": 12,
+      "minDepthM": 1.5,
+      "maxDepthM": 8.0,
+      "spawnWeight": 30,
+      "pullResistance": 0.65,
+      "isMysteryCrate": false,
+      "description": "A dented soup tin from a riverside picnic long ago."
+    },
+    {
+      "id": "bottle_cap",
+      "riverId": "willow_creek",
+      "name": "Starlight Bottle Cap",
+      "rarity": "Common",
+      "weightKg": 0.15,
+      "baseValue": 9,
+      "minDepthM": 1.0,
+      "maxDepthM": 7.0,
+      "spawnWeight": 34,
+      "pullResistance": 0.48,
+      "isMysteryCrate": false,
+      "description": "Shiny crimped steel cap with a faded soda emblem."
+    },
+    {
+      "id": "brass_key",
+      "riverId": "willow_creek",
+      "name": "Old Brass Key",
+      "rarity": "Common",
+      "weightKg": 0.35,
+      "baseValue": 18,
+      "minDepthM": 2.0,
+      "maxDepthM": 9.5,
+      "spawnWeight": 24,
+      "pullResistance": 0.7,
+      "isMysteryCrate": false,
+      "description": "Heavy skeleton key that fits an unknown boathouse door."
+    },
+    {
+      "id": "bicycle_bell",
+      "riverId": "willow_creek",
+      "name": "Chrome Bicycle Bell",
+      "rarity": "Uncommon",
+      "weightKg": 0.9,
+      "baseValue": 28,
+      "minDepthM": 3.0,
+      "maxDepthM": 11.0,
+      "spawnWeight": 18,
+      "pullResistance": 0.88,
+      "isMysteryCrate": false,
+      "description": "Still rings with a cheerful ding once the mud is rinsed off."
+    },
+    {
+      "id": "horseshoe",
+      "riverId": "willow_creek",
+      "name": "Lucky Iron Horseshoe",
+      "rarity": "Uncommon",
+      "weightKg": 1.4,
+      "baseValue": 38,
+      "minDepthM": 4.0,
+      "maxDepthM": 12.5,
+      "spawnWeight": 15,
+      "pullResistance": 1.05,
+      "isMysteryCrate": false,
+      "description": "Forged decades ago; a favorite catch for river magnet fishers."
+    },
+    {
+      "id": "fishing_tackle_box",
+      "riverId": "willow_creek",
+      "name": "Steel Tackle Tin",
+      "rarity": "Uncommon",
+      "weightKg": 1.9,
+      "baseValue": 48,
+      "minDepthM": 4.5,
+      "maxDepthM": 13.5,
+      "spawnWeight": 12,
+      "pullResistance": 1.18,
+      "isMysteryCrate": false,
+      "description": "Packed with colorful lures and brass swivels."
+    },
+    {
+      "id": "vintage_compass",
+      "riverId": "willow_creek",
+      "name": "Pocket Brass Compass",
+      "rarity": "Rare",
+      "weightKg": 2.3,
+      "baseValue": 74,
+      "minDepthM": 6.0,
+      "maxDepthM": 14.0,
+      "spawnWeight": 8,
+      "pullResistance": 1.32,
+      "isMysteryCrate": false,
+      "description": "A jewel-bearing trail compass whose needle still points north."
+    },
+    {
+      "id": "tin_robot",
+      "riverId": "willow_creek",
+      "name": "Wind-Up Tin Robot",
+      "rarity": "Rare",
+      "weightKg": 2.9,
+      "baseValue": 96,
+      "minDepthM": 7.0,
+      "maxDepthM": 14.0,
+      "spawnWeight": 6,
+      "pullResistance": 1.46,
+      "isMysteryCrate": false,
+      "description": "A cheerful vintage wind-up toy tucked neatly in riverbed sand."
+    },
+    {
+      "id": "silver_locket",
+      "riverId": "willow_creek",
+      "name": "Engraved River Locket",
+      "rarity": "Epic",
+      "weightKg": 3.4,
+      "baseValue": 145,
+      "minDepthM": 8.0,
+      "maxDepthM": 14.0,
+      "spawnWeight": 4,
+      "pullResistance": 1.62,
+      "isMysteryCrate": false,
+      "description": "Polished heart-shaped steel-core locket etched with willow leaves."
+    },
+    {
+      "id": "mystery_crate",
+      "riverId": "willow_creek",
+      "name": "Mystery Crate",
+      "rarity": "Mystery",
+      "weightKg": 2.2,
+      "baseValue": 65,
+      "minDepthM": 4.5,
+      "maxDepthM": 14.0,
+      "spawnWeight": 6,
+      "pullResistance": 1.28,
+      "isMysteryCrate": true,
+      "description": "Iron-bound river chest packed with bonus coins and a surprise find!"
+    }
+  ],
+  "upgrades": {
+    "magnet": {
+      "id": "magnet",
+      "name": "Neodymium Magnet",
+      "description": "Expands magnetic pull radius and max catch weight.",
+      "maxLevel": 8,
+      "baseCost": 25,
+      "costMultiplier": 1.55,
+      "baseStat": 1.6,
+      "statPerLevel": 0.65,
+      "radiusBasePx": 38,
+      "radiusPerLevelPx": 7,
+      "statUnit": "kg max"
+    },
+    "rope": {
+      "id": "rope",
+      "name": "Braided Kevlar Rope",
+      "description": "Reaches deeper riverbeds and resists line tension spikes.",
+      "maxLevel": 8,
+      "baseCost": 20,
+      "costMultiplier": 1.52,
+      "baseStat": 8.5,
+      "statPerLevel": 1.2,
+      "snapResistancePerLevel": 0.08,
+      "statUnit": "m depth"
+    },
+    "reel": {
+      "id": "reel",
+      "name": "Precision Crank Reel",
+      "description": "Reels catches faster and cools tension quicker when released.",
+      "maxLevel": 8,
+      "baseCost": 30,
+      "costMultiplier": 1.58,
+      "baseStat": 2.6,
+      "statPerLevel": 0.45,
+      "coolBonusPerLevel": 0.07,
+      "statUnit": "m/s"
+    }
+  },
+  "dailyRewards": [
+    { "day": 1, "coins": 45, "crateBonus": false, "label": "Day 1" },
+    { "day": 2, "coins": 70, "crateBonus": false, "label": "Day 2" },
+    { "day": 3, "coins": 100, "crateBonus": false, "label": "Day 3" },
+    { "day": 4, "coins": 135, "crateBonus": false, "label": "Day 4" },
+    { "day": 5, "coins": 175, "crateBonus": false, "label": "Day 5" },
+    { "day": 6, "coins": 225, "crateBonus": false, "label": "Day 6" },
+    { "day": 7, "coins": 350, "crateBonus": true, "label": "Day 7" }
+  ],
+  "dailyMissions": [
+    {
+      "id": "catch_5",
+      "title": "Catch 5 River Finds",
+      "type": "catches",
+      "target": 5,
+      "rewardCoins": 60
+    },
+    {
+      "id": "earn_120",
+      "title": "Earn 120 Coins Fishing",
+      "type": "coins_earned",
+      "target": 120,
+      "rewardCoins": 75
+    },
+    {
+      "id": "rare_1",
+      "title": "Land 1 Uncommon+ Find",
+      "type": "uncommon_plus",
+      "target": 1,
+      "rewardCoins": 85
+    }
+  ]
+}
